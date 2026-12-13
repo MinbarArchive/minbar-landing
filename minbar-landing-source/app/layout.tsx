@@ -3,12 +3,14 @@ import { MaintenanceGate } from "@/components/maintenance-gate";
 import { loadMaintenanceState } from "@/lib/maintenance";
 import "./globals.css";
 
+const description = "Архив пятничных хутб. Найдите запись по городу, мечети, языку или имени имама.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://minbararhive.ru"),
   title: { default: "Minbar — Архив хутб", template: "%s — Minbar" },
-  description: "Современный архив исламских хутб: слушайте записи по языку, городу, мечети, хазрату и теме.",
-  openGraph: { title: "Minbar — Архив хутб", description: "Слушайте. Размышляйте. Делитесь.", type: "website", images: [{ url: "/og.png", width: 1731, height: 909, alt: "Minbar — Архив хутб" }] },
-  twitter: { card: "summary_large_image", title: "Minbar — Архив хутб", description: "Слушайте. Размышляйте. Делитесь.", images: ["/og.png"] },
+  description,
+  openGraph: { title: "Minbar — Архив хутб", description, type: "website", images: [{ url: "/og.png", width: 1731, height: 909, alt: "Minbar — Архив хутб" }] },
+  twitter: { card: "summary_large_image", title: "Minbar — Архив хутб", description, images: ["/og.png"] },
   manifest: "/site.webmanifest",
   icons: {
     icon: [

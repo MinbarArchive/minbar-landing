@@ -21,8 +21,7 @@ export default async function Home() {
           aria-hidden="true"
         />
         <div className="hero-copy">
-          <p className="eyebrow">Аудиоархив пятничных хутб</p>
-          <h1>Слушайте.<br />Размышляйте.<br /><em>Делитесь.</em></h1>
+          <h1>Архив<br />пятничных <em>хутб</em></h1>
           <p className="hero-lead">
             Находите записи по городу, мечети или имаму и слушайте их в удобное время.
           </p>
