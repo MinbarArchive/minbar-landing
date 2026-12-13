@@ -28,7 +28,8 @@ test("renders the production home page and metadata", async () => {
   );
   const html = await response.text();
   assert.match(html, /<title>Minbar — Архив хутб<\/title>/i);
-  assert.match(html, /<h1>Архив<br\s*\/?>пятничных <em>хутб<\/em><\/h1>/i);
+  assert.match(html, /<h1 class="eyebrow">Архив пятничных хутб<\/h1>/i);
+  assert.match(html, /<p class="daily-phrase"><span>[^<]+<\/span>\s+<span>[^<]+<\/span>\s+<em>[^<]+<\/em><\/p>/i);
   assert.match(html, /Цитата часа/i);
   assert.match(html, /Загрузите аудиозапись хутбы/i);
   assert.doesNotMatch(html, /Загрузите MP3/i);

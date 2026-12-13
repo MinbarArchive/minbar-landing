@@ -1,7 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import { PlayButton } from "@/components/audio-player";
+import { DailyPhrase } from "@/components/daily-phrase";
 import { WeeklyReminder } from "@/components/weekly-reminder";
+import { getMoscowDay } from "@/lib/daily-phrase";
 import { loadKhutbas } from "@/lib/supabase-khutbas";
 
 export default async function Home() {
@@ -21,7 +23,8 @@ export default async function Home() {
           aria-hidden="true"
         />
         <div className="hero-copy">
-          <h1>Архив<br />пятничных <em>хутб</em></h1>
+          <h1 className="eyebrow">Архив пятничных хутб</h1>
+          <DailyPhrase initialDay={getMoscowDay(Date.now())} />
           <p className="hero-lead">
             Находите записи по городу, мечети или имаму и слушайте их в удобное время.
           </p>
